@@ -1,0 +1,137 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #6dd5fa, #2980b9);
+}
+
+/* Weather App Container */
+.weather-app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 20px;
+}
+
+/* Card */
+.weather-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 30px;
+  width: 400px;
+  color: #fff;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+/* Title */
+.app-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+/* Search Box */
+.search-box {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 25px;
+  gap: 10px;
+  width: 100%;
+}
+
+.search-box input {
+  flex: 2;
+  padding: 12px 15px;
+  border-radius: 50px 0 0 50px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.search-box button {
+  flex: 1;
+  padding: 12px 20px;
+  border-radius: 0 50px 50px 0;
+  border: none;
+  background-color: #ffb347;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background-color: #ffcc70;
+}
+
+/* Weather Info */
+.weather-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.temperature {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.city-name {
+  font-size: 40px !important;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #ffeb3b;
+}
+
+.temperature h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.temperature p {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+.weather-icon img {
+  width: 90px;
+  height: 90px;
+}
+
+/* Additional Info */
+.additional-info {
+  display: flex;
+  justify-content: space-between;
+}
+
+.info-box {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 12px 15px;
+  border-radius: 15px;
+  width: 30%;
+  font-size: 0.95rem;
+}
+
+.info-box h3 {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.info-box p {
+  font-weight: 500;
+}
